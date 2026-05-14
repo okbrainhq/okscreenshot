@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>OK Screenshot</string>
+    <key>CFBundleExecutable</key>
+    <string>OKScreenshot</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.oklabs.okscreenshot</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>OK Screenshot</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>OK Screenshot watches Desktop for new PNG screenshots and copies their prefixed file names to the clipboard.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>OK Screenshot can watch a chosen folder for new PNG screenshots and copy their prefixed file names to the clipboard.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>OK Screenshot can watch a chosen folder for new PNG screenshots and copy their prefixed file names to the clipboard.</string>
+</dict>
+</plist>
